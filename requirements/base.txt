@@ -15,7 +15,7 @@ django-bootstrap4==0.0.7
 django-debug-toolbar==2.2  # https://github.com/jazzband/django-debug-toolbar
 django-allauth==0.41.0
 django-rest-auth==0.9.5
-Markdown==3.2.2
+Markdown==3.8.1
 
 # Django REST Framework
 djangorestframework==3.11.1  # https://github.com/encode/django-rest-framework
